@@ -1,11 +1,287 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Backend Developer Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+header{
+    background:#0f172a;
+    color:#fff;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* Hero Section */
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px 8%;
+}
+
+.hero-content h1{
+    font-size:3rem;
+    color:#0f172a;
+}
+
+.hero-content h1 span{
+    color:#0284c7;
+}
+
+.hero-content p{
+    margin:20px 0;
+    font-size:18px;
+    color:#555;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#0284c7;
+    color:#fff;
+    text-decoration:none;
+    border-radius:5px;
+    margin-top:10px;
+}
+
+.btn:hover{
+    background:#0369a1;
+}
+
+/* Sections */
+section{
+    padding:70px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:40px;
+    color:#0f172a;
+}
+
+/* About */
+.about{
+    text-align:center;
+}
+
+/* Skills */
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:#fff;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Projects */
+.projects-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Contact */
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+/* Footer */
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .hero-content h1{
+        font-size:2.2rem;
+    }
+
+    header{
+        flex-direction:column;
+    }
+
+    nav{
+        margin-top:15px;
+    }
+
+    nav a{
+        margin:0 10px;
+    }
+}
+</style>
 </head>
 <body>
-    
+
+<!-- Header -->
+<header>
+    <div class="logo">Portfolio</div>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Hello, I'm Vaishnavi <span>wandkar</span></h1>
+        <h2>Backend Developer</h2>
+        <p>
+            Passionate Backend Developer skilled in creating
+            secure, scalable and efficient web applications.
+        </p>
+
+        <a href="#contact" class="btn">Hire Me</a>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about">
+        <p>
+            I am a Backend Developer with knowledge of
+            Java, Python, Node.js, MySQL and REST APIs.
+            I enjoy building reliable server-side applications,
+            databases and scalable systems.
+        </p>
+    </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill">Java</div>
+        <div class="skill">Python</div>
+        <div class="skill">Node.js</div>
+        <div class="skill">MySQL</div>
+        <div class="skill">MongoDB</div>
+        <div class="skill">REST API</div>
+        <div class="skill">Git & GitHub</div>
+        <div class="skill">Linux</div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project">
+            <h3>Online Food Ordering System</h3>
+            <p>
+                Backend system for food ordering with user login,
+                menu management and order tracking.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Student Management System</h3>
+            <p>
+                CRUD application for managing student records
+                using database integration.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Task Manager API</h3>
+            <p>
+                REST API for task creation, update and deletion
+                with authentication support.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact">
+        <p>Email: yourmail@example.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Location: Maharashtra, India</p>
+
+        <a href="#" class="btn">Download Resume</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Vaishnavi | Backend Developer</p>
+</footer>
+
 </body>
 </html>
