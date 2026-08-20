@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Register - Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+/* Background */
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #020617,
+        #0f172a,
+        #1d4ed8,
+        #0ea5e9
+    );
+
+    background-size:400% 400%;
+    animation:gradient 10s ease infinite;
+}
+
+/* Background Animation */
+@keyframes gradient{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+/* Register Card */
+.register-box{
+
+    width:390px;
+    padding:35px;
+
+    background:rgba(255,255,255,0.12);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    border-radius:22px;
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,0.35);
+
+    text-align:center;
+
+    color:white;
+}
+
+/* Heading */
+
+.register-box h1{
+
+    font-size:32px;
+
+    margin-bottom:8px;
+}
+
+.register-box p{
+
+    color:#dbeafe;
+
+    margin-bottom:22px;
+}
+
+/* Input */
+
+.input-box{
+
+    width:100%;
+
+    padding:14px;
+
+    margin:8px 0;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    background:white;
+
+    color:#0f172a;
+}
+
+.input-box:focus{
+
+    box-shadow:
+        0 0 0 2px #38bdf8,
+        0 0 15px #38bdf8;
+}
+
+/* Register Button */
+
+.register-btn{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-top:12px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#06b6d4;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.register-btn:hover{
+
+    background:#0284c7;
+
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 0 20px #38bdf8;
+}
+
+/* Terms */
+
+.terms{
+
+    font-size:13px;
+
+    margin-top:15px;
+
+    color:#dbeafe;
+}
+
+.terms a{
+
+    color:#7dd3fc;
+
+    text-decoration:none;
+}
+
+/* Login Link */
+
+.login-link{
+
+    margin-top:18px;
+
+    color:#e0f2fe;
+}
+
+.login-link a{
+
+    color:#38bdf8;
+
+    font-weight:bold;
+
+    text-decoration:none;
+}
+
+/* Back */
+
+.back{
+
+    display:block;
+
+    margin-top:15px;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:14px;
+}
+
+.back:hover{
+
+    color:#38bdf8;
+}
+
+
+/* Mobile */
+
+@media(max-width:450px){
+
+    .register-box{
+
+        width:90%;
+
+        padding:28px 22px;
+    }
+
+    .register-box h1{
+
+        font-size:28px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<div class="register-box">
+
+    <h1>Create Account</h1>
+
+    <p>Join My Portfolio</p>
+
+
+    <form>
+
+
+        <!-- Full Name -->
+
+        <input
+        type="text"
+        class="input-box"
+        placeholder="Full Name"
+        required>
+
+
+        <!-- Email -->
+
+        <input
+        type="email"
+        class="input-box"
+        placeholder="Email Address"
+        required>
+
+
+        <!-- Username -->
+
+        <input
+        type="text"
+        class="input-box"
+        placeholder="Username"
+        required>
+
+
+        <!-- Password -->
+
+        <input
+        type="password"
+        class="input-box"
+        placeholder="Create Password"
+        required>
+
+
+        <!-- Confirm Password -->
+
+        <input
+        type="password"
+        class="input-box"
+        placeholder="Confirm Password"
+        required>
+
+
+        <!-- Register -->
+
+        <button
+        type="submit"
+        class="register-btn">
+
+            Create Account
+
+        </button>
+
+
+        <!-- Terms -->
+
+        <div class="terms">
+
+            By creating an account, you agree to our
+            <a href="#">Terms & Conditions</a>
+
+        </div>
+
+
+        <!-- Login -->
+
+        <div class="login-link">
+
+            Already have an account?
+
+            <a href="login.html">
+                Login
+            </a>
+
+        </div>
+
+
+        <!-- Back -->
+
+        <a
+        href="index.html"
+        class="back">
+
+            ← Back to Portfolio
+
+        </a>
+
+
+    </form>
+
+</div>
+
+
+</body>
+<p>
+Already have an account?
+<a href="login.html">Login</a>
+</p>
